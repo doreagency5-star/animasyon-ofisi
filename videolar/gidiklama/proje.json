@@ -1,0 +1,234 @@
+{
+ "baslik": "Kendini neden gıdıklayamazsın?",
+ "tur": "bilgi",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "komedi",
+ "kapak": {
+  "yazi": "Beynin seni kandırıyor",
+  "an": 2.96
+ },
+ "karakterler": {
+  "can": {
+   "ten": "#c98d63",
+   "sac": "#1c1512",
+   "sac_stil": "kisa",
+   "ust": "#2b2d36",
+   "kapuson": true,
+   "alt": "#34466b",
+   "gozluk": true,
+   "goz": "#5a3317",
+   "tohum": 5,
+   "ses": 7
+  },
+  "ece": {
+   "kadin": true,
+   "ten": "#eab792",
+   "sac": "#4a2413",
+   "sac_stil": "dalgali",
+   "ust": "#f0ad12",
+   "alt": "#26304f",
+   "goz": "#3f7a4a",
+   "boy": 0.96,
+   "tohum": 2,
+   "ses": 1
+  }
+ },
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "oda",
+   "zaman": "gunduz",
+   "oyuncular": [
+    {
+     "id": "can",
+     "x": -0.42,
+     "yon": 14
+    },
+    {
+     "id": "ece",
+     "x": 0.45,
+     "yon": -24
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "can",
+     "metin": "Ya, kendimi gıdıklıyorum ama hiç gülmüyorum!",
+     "duygu": "saskin",
+     "hareket": "gidikla",
+     "kamera": "orta",
+     "tepki": "alayci",
+     "vurgu": "Hiç olmuyor"
+    },
+    {
+     "kim": "ece",
+     "metin": "Dur, bir de ben deneyeyim.",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": "yakin",
+     "tepki": "korku"
+    },
+    {
+     "kim": "can",
+     "metin": "Hahaha! Tamam, tamam, dur!",
+     "okunus": "<laugh> Tamam, tamam, dur!",
+     "duygu": "mutlu",
+     "hareket": "gul",
+     "kamera": "ikili",
+     "sars": true,
+     "hareketler": {
+      "ece": "gidikla"
+     },
+     "duygular": {
+      "ece": "mutlu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "laboratuvar",
+   "zaman": "gunduz",
+   "oyuncular": [
+    {
+     "id": "can",
+     "x": -0.45,
+     "yon": 30
+    },
+    {
+     "id": "ece",
+     "x": 0.42,
+     "yon": -22
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "can",
+     "metin": "Parmak aynı, yer aynı. E, fark ne?",
+     "duygu": "merakli",
+     "hareket": "dusun",
+     "kamera": "yorunge",
+     "nesne": "soru"
+    },
+    {
+     "kim": "ece",
+     "metin": "Fark beyninde. Beyincik, kendi hareketini önceden tahmin ediyor.",
+     "duygu": "notr",
+     "hareket": "anlat",
+     "kamera": [
+      "itme",
+      "ikili"
+     ],
+     "nesne": "beyin",
+     "vurgu": "Beyincik",
+     "tepki": "merakli"
+    },
+    {
+     "kim": "ece",
+     "metin": "Sonra da o hissi kısıyor. Sürpriz kalmıyor.",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": "alcak",
+     "vurgu": "Sürpriz yok"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "kutuphane",
+   "zaman": "aksam",
+   "oyuncular": [
+    {
+     "id": "can",
+     "x": -0.42,
+     "yon": 22
+    },
+    {
+     "id": "ece",
+     "x": 0.45,
+     "yon": -22
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "can",
+     "metin": "Yani beynim, şakanın sonunu biliyor!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "nesne": "ampul"
+    },
+    {
+     "kim": "ece",
+     "metin": "Ama kandırabilirsin. Bir deneyde araya robot koymuşlar.",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": [
+      "tepe",
+      "omuz"
+     ],
+     "tepki": "merakli"
+    },
+    {
+     "kim": "ece",
+     "metin": "Dokunuş saniyenin beşte biri kadar gecikince, his daha gıdıklayıcı olmuş.",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": [
+      "yakin",
+      "yorunge"
+     ],
+     "nesne": "saat",
+     "vurgu": "0,2 saniye"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "sokak",
+   "zaman": "gece",
+   "son_bekle": 0.25,
+   "oyuncular": [
+    {
+     "id": "can",
+     "x": -0.42,
+     "yon": 20
+    },
+    {
+     "id": "ece",
+     "x": 0.45,
+     "yon": -20
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "can",
+     "metin": "O zaman bana gecikmeli bir robot lazım.",
+     "duygu": "mutlu",
+     "hareket": "sevin",
+     "kamera": "genis",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "ece",
+     "metin": "Ya da, bir arkadaş.",
+     "duygu": "mutlu",
+     "hareket": "omuzsilk",
+     "kamera": "yakin",
+     "bekle": 0.2
+    },
+    {
+     "kim": "can",
+     "metin": "Peki sen, en çok nerenden gıdıklanıyorsun?",
+     "duygu": "merakli",
+     "hareket": "isaret",
+     "kamera": "itme",
+     "nesne": "soru",
+     "tepki": "mutlu"
+    }
+   ]
+  }
+ ]
+}
