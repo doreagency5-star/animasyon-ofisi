@@ -1,0 +1,62 @@
+[
+ {
+  "konu": "Kendini neden gıdıklayamazsın?",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 9,
+   "ozgunluk": 6,
+   "kanit": 10,
+   "guvenlik": 10
+  }
+ },
+ {
+  "konu": "Esnemek neden bulaşıcı?",
+  "puan": {
+   "merak": 8,
+   "paylasim": 8,
+   "duygu": 6,
+   "gorsellik": 7,
+   "ozgunluk": 5,
+   "kanit": 6,
+   "guvenlik": 10
+  }
+ },
+ {
+  "konu": "Kendi sesin kayıtta neden farklı?",
+  "puan": {
+   "merak": 8,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 6,
+   "ozgunluk": 5,
+   "kanit": 9,
+   "guvenlik": 10
+  }
+ },
+ {
+  "konu": "Dejavu neden olur?",
+  "puan": {
+   "merak": 9,
+   "paylasim": 7,
+   "duygu": 6,
+   "gorsellik": 6,
+   "ozgunluk": 4,
+   "kanit": 5,
+   "guvenlik": 9
+  }
+ },
+ {
+  "konu": "Aşırı sıcakta vücuda ne olur?",
+  "puan": {
+   "merak": 7,
+   "paylasim": 5,
+   "duygu": 5,
+   "gorsellik": 7,
+   "ozgunluk": 4,
+   "kanit": 8,
+   "guvenlik": 6
+  }
+ }
+]

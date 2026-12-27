@@ -1,0 +1,9 @@
+{
+ "durum": "acik",
+ "gizlilik": "public",
+ "saat_dilimi": "Europe/Belgrade",
+ "gunluk_sinir": 1,
+ "saatler": ["18:00"],
+ "sonraki_asama": {"kosul": "7 ayri gun sorunsuz yayin", "gunluk_sinir": 3, "saatler": ["12:00", "17:00", "21:00"]},
+ "tur_sirasi": ["ilginc bilgi", "gunluk hayat komedisi", "gercek hikaye veya tarih"]
+}

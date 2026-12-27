@@ -1,0 +1,203 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Gıdıklanma her yıl merak edilen bir konu, gündeme bağlı değil."
+    },
+    {
+     "ajan": "A015",
+     "tur": "oneri",
+     "soz": "Kendi sesimizin kayıtta farklı gelmesi de güçlü bir aday."
+    },
+    {
+     "no": "k1",
+     "ajan": "A019",
+     "tur": "itiraz",
+     "soz": "Gıdıklanma çok işlendi. Düz anlatırsak kimse bakmaz."
+    },
+    {
+     "cevap": "k1",
+     "ajan": "A029",
+     "tur": "cozum",
+     "soz": "Anlatıcı yerine iki arkadaşın denemesiyle açalım. İzleyici aynı anda kendi üzerinde dener."
+    },
+    {
+     "ajan": "A037",
+     "tur": "gorus",
+     "soz": "İki bağımsız, sağlam kaynak var."
+    }
+   ],
+   "karar": "Gıdıklanma. Ders gibi değil, iki arkadaşın deneyi gibi anlatılacak."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Beyninin en garip hatası bu."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Can kendini gıdıklamaya çalışarak açılsın, hiç açıklama yapmadan."
+    },
+    {
+     "no": "a1",
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Bu bir hata değil, beynin normal çalışması. İlk cümle yanıltıcı."
+    },
+    {
+     "cevap": "a1",
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "Hareketle açıyoruz, hata sözünü kullanmıyoruz."
+    }
+   ],
+   "karar": "İlk karede Can kendini gıdıklıyor ve gülmüyor."
+  },
+  {
+   "konu": "Robot deneyi nasıl anlatılacak?",
+   "konusmalar": [
+    {
+     "ajan": "A045",
+     "tur": "oneri",
+     "soz": "Beyni robotla kandırdılar diyelim."
+    },
+    {
+     "ajan": "A043",
+     "tur": "oneri",
+     "soz": "Gecikme 200 milisaniyeye kadar arttıkça gıdıklanma hissi arttı. Saniyenin beşte biri diyebiliriz."
+    },
+    {
+     "no": "r1",
+     "ajan": "A047",
+     "tur": "itiraz",
+     "soz": "Tam gıdıklandılar demek fazla. Ölçülen şey, hissin daha gıdıklayıcı bulunması."
+    },
+    {
+     "cevap": "r1",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Cümle şöyle oldu: his daha gıdıklayıcı oldu."
+    }
+   ],
+   "karar": "Kesin yargı yerine deneyin ölçtüğü şey söylenecek."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Can robot isteyince Ece arkadaş önersin."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "En sonda izleyiciye nereden gıdıklandığı sorulsun."
+    },
+    {
+     "no": "f1",
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "İki final süreyi uzatır."
+    },
+    {
+     "cevap": "f1",
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Arkadaş cümlesini dört kelimeye indirdim, ikisi de sığıyor."
+    }
+   ],
+   "karar": "Kısa espri, ardından soru."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Kalıcı ve herkesin deneyebileceği bir konu."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "Diyaloglu deney açısı ayırt edici."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "İki kaynakla uyumlu, sayı doğrulandı."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa, son söz soruyla bitiyor."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "İzleyici kendi üzerinde deneyebiliyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "İki karakter renk ve siluetle ayrı."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört farklı mekan var."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Gece sahnesinde dolgu ışığı açık."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Sekiz farklı kamera açısı var."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Her replikte farklı duygu ve hareket var."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Kadın ve erkek ses net ayrı."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Merak müziği bilgi videosuna uygun."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Altyazı en çok üç kelimelik parçalar."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçümler render sonrası yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Dış malzeme ve gerçek kişi yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Yükleme yalnız kanal bağlanınca yapılacak."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "İlk deney: hareketle açılış."
+  }
+ }
+}
