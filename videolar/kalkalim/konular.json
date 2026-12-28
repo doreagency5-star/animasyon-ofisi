@@ -1,0 +1,86 @@
+[
+ {
+  "konu": "Hadi biz kalkalım: bitmeyen kapı vedası",
+  "puan": {
+   "merak": 8,
+   "paylasim": 10,
+   "duygu": 9,
+   "gorsellik": 9,
+   "ozgunluk": 7,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 88.0,
+  "elendi": null
+ },
+ {
+  "konu": "Beş dakikaya oradayım diyen arkadaş",
+  "puan": {
+   "merak": 7,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 5,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 78.0,
+  "elendi": null
+ },
+ {
+  "konu": "Hesabı ben ödeyeceğim kavgası",
+  "puan": {
+   "merak": 7,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 4,
+   "kanit": 10,
+   "guvenlik": 9
+  },
+  "toplam": 76.0,
+  "elendi": null
+ },
+ {
+  "konu": "Komşunun tabağını boş geri verememek",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 8,
+   "gorsellik": 6,
+   "ozgunluk": 7,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 75.4,
+  "elendi": null
+ },
+ {
+  "konu": "Çayı bitirince bardağın hemen dolması",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 6,
+   "ozgunluk": 7,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 74.6,
+  "elendi": null
+ },
+ {
+  "konu": "Poşet dolu poşet çekmecesi",
+  "puan": {
+   "merak": 6,
+   "paylasim": 8,
+   "duygu": 6,
+   "gorsellik": 6,
+   "ozgunluk": 6,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 69.2,
+  "elendi": null
+ }
+]

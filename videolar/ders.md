@@ -1,2 +1,4 @@
 # Ders defteri
 - 2026-12-27 gidiklama: ilk Short, bilgi türü, hareketle açılış, 27,6 sn. Sonuç bekleniyor.
+
+- 2026-12-28 gidiklama: gizli (private) yayınlandı, Metricool'da henüz izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: kalkalim, komedi türü, saat yazılarıyla ilerleyen döngülü final, 31,8 sn.

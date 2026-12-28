@@ -1,0 +1,203 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Kapıda bitmeyen veda her yıl geçerli, gündeme bağlı değil."
+    },
+    {
+     "ajan": "A014",
+     "tur": "oneri",
+     "soz": "Beş dakikaya oradayım diyen arkadaş da güçlü."
+    },
+    {
+     "ajan": "A019",
+     "tur": "itiraz",
+     "soz": "Misafir skeçleri çok yapıldı, düz anlatırsak sıradan kalır.",
+     "no": "k1"
+    },
+    {
+     "ajan": "A029",
+     "tur": "cozum",
+     "soz": "Her sahnede saat ve mekan ilerlesin, veda sabaha kadar sürsün.",
+     "cevap": "k1"
+    }
+   ],
+   "karar": "Bitmeyen veda; dört mekan, dört saat."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Hadi hanım, biz artık kalkalım cümlesiyle açalım."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Rıza kapıyı göstererek başlasın."
+    },
+    {
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Önceki videodaki gibi şaşkın bir soruyla açmayalım.",
+     "no": "a1"
+    },
+    {
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "Soru yok; sakin bir cümle ve saat yazısı var, komedi sonradan büyüyor.",
+     "cevap": "a1"
+    }
+   ],
+   "karar": "İlk cümle kalkalım, ekranda saat 21.00."
+  },
+  {
+   "konu": "En riskli nokta: sürpriz ve incitme",
+   "konusmalar": [
+    {
+     "ajan": "A054",
+     "tur": "oneri",
+     "soz": "Arabaya kadar uğurlansınlar."
+    },
+    {
+     "ajan": "A053",
+     "tur": "oneri",
+     "soz": "Karşı apartmanda oturdukları ortaya çıksın."
+    },
+    {
+     "ajan": "A047",
+     "tur": "itiraz",
+     "soz": "Karşıda oturan insan arabaya binmez, mantık bozulur.",
+     "no": "r1"
+    },
+    {
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Araba sahnesi çıktı, konuşma sokakta kapı önünde geçiyor.",
+     "cevap": "r1"
+    },
+    {
+     "ajan": "A036",
+     "tur": "gorus",
+     "soz": "Kimseyle alay edilmiyor, herkes sevimli kalıyor."
+    }
+   ],
+   "karar": "Araba sahnesi silindi, sürpriz üçüncü sahnede."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Kahvaltıya kalsınlar."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "Son cümle ilk cümleye bağlansın."
+    },
+    {
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "Kısa kalkamayız repliği düz okunuyor.",
+     "no": "f1"
+    },
+    {
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Replik daha konuşur gibi yeniden yazıldı.",
+     "cevap": "f1"
+    }
+   ],
+   "karar": "Kalkamayız ile bitiyor, baştaki kalkalım ile döngü kuruyor."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Kalıcı bir konu."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "Saat ve mekan ilerlemesi ayırt edici."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Kurgu olduğu açıklamada yazıyor."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "Döngüyle bitiyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "Üç karakter yaş, saç ve renkle ayrı."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört yeni mekan var."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Gece sahnesinde sokak ışığı var."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Kamera açıları çeşitli."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Dinleyenlerin de tepkisi var."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Üç ses birbirinden ayrı."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Komedi müziği uygun."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Gerçek kişi ve marka yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Boş yayın saati var."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: komedi türü ve döngülü final."
+  }
+ }
+}
