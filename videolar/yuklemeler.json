@@ -6,6 +6,17 @@
   "link": "https://www.youtube.com/shorts/05HPvKSbabI",
   "tarih": "2026-12-27T21:21:00+01:00",
   "gizlilik": "private",
-  "yol": "metricool"
+  "yol": "metricool",
+  "durum": "yayinlandi"
+ },
+ {
+  "proje": "kalkalim",
+  "baslik": "\"Hadi biz kalkalım\" dedikten sonra olanlar",
+  "tarih": "2026-12-28T18:00:00+01:00",
+  "gizlilik": "public",
+  "yol": "metricool",
+  "metricool_id": 489225291,
+  "metricool_uuid": "3364953282304559048",
+  "durum": "planlandi"
  }
 ]
