@@ -1,0 +1,72 @@
+[
+ {
+  "konu": "Bezelyeyle insan uyandıran kadın: Mary Smith",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 10,
+   "ozgunluk": 7,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 87.6,
+  "elendi": null
+ },
+ {
+  "konu": "Belçika'da postacı kediler denemesi",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 9,
+   "ozgunluk": 7,
+   "kanit": 5,
+   "guvenlik": 10
+  },
+  "toplam": 83.0,
+  "elendi": null
+ },
+ {
+  "konu": "Eskiden zaman nasıl ölçülürdü?",
+  "puan": {
+   "merak": 7,
+   "paylasim": 6,
+   "duygu": 5,
+   "gorsellik": 7,
+   "ozgunluk": 5,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 65.6,
+  "elendi": null
+ },
+ {
+  "konu": "Yanlışlıkla bulunan icatlar",
+  "puan": {
+   "merak": 7,
+   "paylasim": 6,
+   "duygu": 5,
+   "gorsellik": 7,
+   "ozgunluk": 4,
+   "kanit": 7,
+   "guvenlik": 10
+  },
+  "toplam": 62.6,
+  "elendi": null
+ },
+ {
+  "konu": "Napolyon'a saldıran tavşanlar",
+  "puan": {
+   "merak": 8,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 9,
+   "ozgunluk": 5,
+   "kanit": 4,
+   "guvenlik": 8
+  },
+  "toplam": 72.4,
+  "elendi": "kanıt"
+ }
+]

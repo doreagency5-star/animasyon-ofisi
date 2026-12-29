@@ -1,0 +1,198 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Bezelyeyle uyandırma işi gerçek ve görüntüsü çok güçlü."
+    },
+    {
+     "ajan": "A014",
+     "tur": "oneri",
+     "soz": "Postacı kediler de çok sevimli."
+    },
+    {
+     "no": "k1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Kedilerin gerçekten posta taşıdığına itiraz eden haber var."
+    },
+    {
+     "cevap": "k1",
+     "ajan": "A031",
+     "tur": "cozum",
+     "soz": "Kediler elendi; Mary Smith dört kaynakta aynı anlatılıyor."
+    }
+   ],
+   "karar": "Mary Smith ve insan çalar saatler."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Soru ile açalım."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Mary bezelye üflerken başlasın."
+    },
+    {
+     "no": "a1",
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Soruyla açmak ilk videoya benzer."
+    },
+    {
+     "cevap": "a1",
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "Konuşmadan önce hareket var: önce üflüyor, sonra sesleniyor."
+    }
+   ],
+   "karar": "Sessiz üfleme, ardından uyandırma cümlesi."
+  },
+  {
+   "konu": "En riskli bilgi",
+   "konusmalar": [
+    {
+     "ajan": "A047",
+     "tur": "oneri",
+     "soz": "Kapıya vurulmuyordu çünkü komşular şikayet ediyordu diyelim."
+    },
+    {
+     "ajan": "A051",
+     "tur": "oneri",
+     "soz": "Ücreti ve Pazar tatilini söyleyelim."
+    },
+    {
+     "no": "r1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Komşu şikayeti okunan kaynaklarda yok; 'her gün' de yanlış, Pazar çalışmıyordu."
+    },
+    {
+     "cevap": "r1",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Komşu cümlesi çıktı, 'Pazar hariç' yazıldı. Pahalı saat bilgisi mesleğin başlangıcı için söyleniyor."
+    }
+   ],
+   "karar": "Yalnız kaynaklı bilgiler kaldı."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Onu kim uyandırıyordu sorusuyla bitsin."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "Tom işe pijamayla gelmiş olsun."
+    },
+    {
+     "no": "f1",
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "Mary'yi kimin uyandırdığını bilmiyoruz, cevap uyduramayız."
+    },
+    {
+     "cevap": "f1",
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Mary soruyu geçiştiriyor, pijama şakası geliyor, 'baştan uyandır' başa bağlanıyor."
+    }
+   ],
+   "karar": "Pijama sürprizi ve başa dönen son cümle."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Zamana bağlı değil."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "İlk tarih videosu."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Her bilgi en az iki kaynakta."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "Final başa bağlanıyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "İki karakter yeni ve farklı."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört yeni mekan."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Gece, ocak ve şafak ışığı ayrı."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Açılar çeşitli."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Üfleme hareketi yeni."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Anlaşılırlık yüzde 90 üstü."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Merak müziği uygun."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Yaşayan kişi ve marka yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Boş yayın saati var."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: tarih türü ve sessiz hareketle açılış."
+  }
+ }
+}

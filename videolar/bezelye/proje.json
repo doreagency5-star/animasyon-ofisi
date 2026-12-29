@@ -1,0 +1,340 @@
+{
+ "baslik": "Bu kadın insanları bezelyeyle uyandırıyordu",
+ "tur": "bilgi",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "merak",
+ "muzik_tohum": 77,
+ "kapak": {
+  "yazi": "İnsan çalar saat",
+  "an": 0.45
+ },
+ "karakterler": {
+  "mary": {
+   "kadin": true,
+   "ten": "#efc4a8",
+   "sac": "#d2bf98",
+   "kas": "#8f887c",
+   "sac_stil": "dalgali",
+   "ust": "#e6dcc4",
+   "ceket": "#5c2a3c",
+   "etek": "#33415c",
+   "alt": "#2b2d36",
+   "kot": false,
+   "ayakkabi": "#2f1f16",
+   "goz": "#3f6a8a",
+   "dudak": "#b0565a",
+   "sapka": "fotr",
+   "sapka_renk": "#5c2a3c",
+   "sapka_serit": "#d8a13a",
+   "boru": true,
+   "boy": 0.93,
+   "tohum": 12,
+   "ses": 0,
+   "yuz": {
+    "cene": 0.5,
+    "burun": 0.95,
+    "yanak": 1.2,
+    "dudak": 0.5,
+    "kas": 0.3,
+    "yasli": 0.9
+   }
+  },
+  "tom": {
+   "ten": "#e3a886",
+   "sac": "#a5521f",
+   "kas": "#8a4218",
+   "sac_stil": "kisa",
+   "ust": "#ece4d0",
+   "cizgi": "#4f79a8",
+   "alt": "#ece4d0",
+   "kot": false,
+   "ayakkabi": "#8a4a2c",
+   "goz": "#4a6b3a",
+   "sapka": "gecelik",
+   "sapka_renk": "#d99a24",
+   "boy": 1.05,
+   "tohum": 21,
+   "ses": 5,
+   "yuz": {
+    "cene": 0.7,
+    "burun": 1.5,
+    "yanak": 0.9,
+    "dudak": 0.7,
+    "kas": 0.9,
+    "yasli": 0.1
+   }
+  }
+ },
+ "efektler": [
+  {
+   "sahne": "s1",
+   "t": 0.14,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s1",
+   "t": 0.24000000000000002,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s1",
+   "t": 0.34,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s1",
+   "t": 0.44000000000000006,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s1",
+   "t": 0.54,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s1",
+   "t": 0.64,
+   "ad": "puf"
+  },
+  {
+   "sahne": "s2",
+   "t": 0.02,
+   "ad": "tik"
+  },
+  {
+   "sahne": "s2",
+   "t": 0.12,
+   "ad": "tik"
+  },
+  {
+   "sahne": "s2",
+   "t": 0.2,
+   "ad": "tik"
+  },
+  {
+   "sahne": "s2",
+   "t": 0.33,
+   "ad": "tik"
+  },
+  {
+   "sahne": "s2",
+   "t": 0.42,
+   "ad": "tik"
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "londra",
+   "zaman": "gece",
+   "bas_bekle": 0.72,
+   "oyuncular": [
+    {
+     "id": "mary",
+     "x": 0,
+     "yon": 42
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "mary",
+     "metin": "Tom! Kalk bakalım, işe geç kalacaksın!",
+     "duygu": "mutlu",
+     "hareket": "ufle",
+     "kamera": "orta",
+     "vurgu": "Londra, 1930'lar"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "yatakodasi",
+   "zaman": "gece",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "tom",
+     "x": 0.1,
+     "yon": -12
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "tom",
+     "metin": "Aa! Ne oluyor? Camıma dolu mu yağıyor?",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": [
+      "yakin",
+      "alcak"
+     ],
+     "sars": true
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "londra",
+   "zaman": "gece",
+   "oyuncular": [
+    {
+     "id": "tom",
+     "x": -0.44,
+     "yon": 26
+    },
+    {
+     "id": "mary",
+     "x": 0.42,
+     "yon": -26
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "mary",
+     "metin": "Dolu değil evladım, kuru bezelye! Ben senin çalar saatinim.",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": [
+      "ikili",
+      "itme"
+     ],
+     "nesne": "bezelye",
+     "nesne_gec": 0.1,
+     "vurgu": "Kuru bezelye",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "tom",
+     "metin": "Ne yani, senin işin bu mu?",
+     "duygu": "saskin",
+     "hareket": "omuzsilk",
+     "kamera": "yakin",
+     "vurgu": "Gerçek bir meslek",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "mary",
+     "metin": "Tabii! Kimimiz uzun sopayla cama vurur, ben üflerim.",
+     "duygu": "mutlu",
+     "hareket": "isaret",
+     "kamera": [
+      "yorunge",
+      "genis"
+     ],
+     "tepki": "merakli"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "ocakbasi",
+   "pozlama": 1.32,
+   "zaman": "gece",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "mary",
+     "x": -0.42,
+     "yon": 26
+    },
+    {
+     "id": "tom",
+     "x": 0.45,
+     "yon": -24
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "tom",
+     "metin": "E, ben kendime bir çalar saat alsam?",
+     "duygu": "merakli",
+     "hareket": "dusun",
+     "kamera": "orta",
+     "nesne": "saat",
+     "nesne_boy": 0.72,
+     "nesne_yan": -1,
+     "tepki": "alayci"
+    },
+    {
+     "kim": "mary",
+     "metin": "Bu iş başladığında saatler hem pahalıydı, hem de şaşardı!",
+     "duygu": "alayci",
+     "hareket": "anlat",
+     "kamera": [
+      "yakin",
+      "ikili"
+     ],
+     "tepki": "merakli"
+    },
+    {
+     "kim": "mary",
+     "metin": "Haftada altı peni! Pazar hariç, her sabah kapındayım.",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": "itme",
+     "okunus": "Haftada altı peni! Pazar hariç, her sabah kapındayım.",
+     "nesne": "para",
+     "vurgu": "Haftada 6 peni",
+     "tepki": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "mekan": "rihtim",
+   "zaman": "aksam",
+   "son_bekle": 0.35,
+   "oyuncular": [
+    {
+     "id": "tom",
+     "x": -0.45,
+     "yon": 24
+    },
+    {
+     "id": "mary",
+     "x": 0.43,
+     "yon": -24
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "tom",
+     "metin": "İyi de Mary, seni sabahın üçünde kim uyandırıyor?",
+     "duygu": "merakli",
+     "hareket": "isaret",
+     "kamera": [
+      "alcak",
+      "omuz"
+     ],
+     "tepki": "saskin",
+     "vurgu": "Saat 03.00"
+    },
+    {
+     "kim": "mary",
+     "metin": "Sen onu bırak da, işe pijamayla gelmişsin!",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": [
+      "yakin",
+      "genis"
+     ],
+     "tepki": "saskin"
+    },
+    {
+     "kim": "tom",
+     "metin": "Eyvah! Beni baştan uyandır!",
+     "duygu": "korku",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "sars": true,
+     "tepki": "mutlu",
+     "hareketler": {
+      "mary": "gul"
+     }
+    }
+   ]
+  }
+ ]
+}
