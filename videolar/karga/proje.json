@@ -1,0 +1,500 @@
+{
+ "baslik": "Kargalar yüzünü unutmaz",
+ "tur": "bilgi",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "gerilim",
+ "muzik_tohum": 58,
+ "kapak": {
+  "yazi": "Karga seni unutmaz",
+  "an": 1.4
+ },
+ "karakterler": {
+  "bora": {
+   "ten": "#b97850",
+   "sac": "#1d1512",
+   "sac_stil": "kivircik",
+   "sakal": true,
+   "ust": "#c8452e",
+   "alt": "#4a4034",
+   "kot": false,
+   "kumas": "orme",
+   "ayakkabi": "#d8c7a4",
+   "goz": "#3a2516",
+   "boy": 1.05,
+   "tohum": 31,
+   "ses": 7,
+   "yuz": {
+    "cene": 0.8,
+    "burun": 1.1,
+    "yanak": 0.5,
+    "dudak": 0.9,
+    "kas": 1.2
+   }
+  },
+  "bora2": {
+   "ten": "#b97850",
+   "sac": "#1d1512",
+   "sac_stil": "kisa",
+   "sakal": true,
+   "ust": "#3b4250",
+   "alt": "#4a4034",
+   "kot": false,
+   "kumas": "orme",
+   "ayakkabi": "#d8c7a4",
+   "goz": "#3a2516",
+   "boy": 1.05,
+   "tohum": 31,
+   "ses": 7,
+   "yuz": {
+    "cene": 0.8,
+    "burun": 1.1,
+    "yanak": 0.5,
+    "dudak": 0.9,
+    "kas": 1.2
+   },
+   "ceket": "#b8935c",
+   "sapka": "fotr",
+   "sapka_renk": "#7a5636",
+   "serit": "#2b1d14",
+   "gozluk": "#17171a",
+   "koyu_cam": true
+  },
+  "defne": {
+   "kadin": true,
+   "ten": "#dfa27a",
+   "sac": "#7a4226",
+   "sac_stil": "uzun",
+   "ust": "#f0e6d4",
+   "ceket": "#3f7f78",
+   "alt": "#6a3b4c",
+   "kot": false,
+   "ayakkabi": "#4a2f22",
+   "goz": "#4a6a72",
+   "dudak": "#c05560",
+   "boy": 0.95,
+   "tohum": 17,
+   "ses": 2,
+   "yuz": {
+    "cene": 0.2,
+    "burun": 0.6,
+    "yanak": 0.9,
+    "dudak": 1.0,
+    "kas": 0.5
+   }
+  }
+ },
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "park",
+   "zaman": "gunduz",
+   "bas_bekle": 0.75,
+   "oyuncular": [
+    {
+     "id": "bora",
+     "x": -0.42,
+     "yon": 20
+    },
+    {
+     "id": "defne",
+     "x": 0.45,
+     "yon": -24
+    }
+   ],
+   "direkler": [
+    {
+     "x": -0.06,
+     "z": -0.62,
+     "h": 1.3
+    }
+   ],
+   "kargalar": [
+    {
+     "x": -0.06,
+     "y": 1.31,
+     "z": -0.62,
+     "yon": -25,
+     "gel": [
+      0,
+      1.35,
+      [
+       1.0,
+       2.5,
+       0.7
+      ],
+      [
+       -0.15,
+       1.98,
+       0.42
+      ],
+      [
+       -0.85,
+       1.9,
+       -0.2
+      ]
+     ],
+     "gak": [
+      0.1,
+      0.45,
+      4.1
+     ],
+     "gur": 0.8
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "bora",
+     "metin": "Hoop! Bu karga yine mi geldi?",
+     "duygu": "korku",
+     "hareket": "sasir",
+     "kamera": "orta",
+     "sars": true,
+     "tepki": "saskin"
+    },
+    {
+     "kim": "defne",
+     "metin": "Dur bakayım, sen bu kuşa ne yaptın?",
+     "duygu": "merakli",
+     "hareket": "isaret",
+     "kamera": "ikili",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "bora",
+     "metin": "Geçen yıl bir kere kovaladım. O kadar!",
+     "duygu": "saskin",
+     "hareket": "omuzsilk",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "kampus",
+   "zaman": "gunduz",
+   "oyuncular": [
+    {
+     "id": "defne",
+     "x": -0.44,
+     "yon": 24
+    },
+    {
+     "id": "bora",
+     "x": 0.42,
+     "yon": -24
+    }
+   ],
+   "direkler": [
+    {
+     "x": 0,
+     "z": -0.62,
+     "h": 1.22,
+     "renk": "#4a4f55"
+    }
+   ],
+   "kargalar": [
+    {
+     "x": 0,
+     "y": 1.23,
+     "z": -0.62,
+     "yon": 20,
+     "gak": [
+      2.6
+     ],
+     "gur": 0.5
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "defne",
+     "metin": "Eyvah! Kargalar yüz tanır. Deneyi bile var!",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": [
+      "ikili",
+      "itme"
+     ],
+     "vurgu": "Gerçek deney",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "defne",
+     "metin": "Araştırmacılar maske takıp karga yakaladı, sonra bıraktı.",
+     "duygu": "notr",
+     "hareket": "anlat",
+     "kamera": "alcak",
+     "nesne": "maske",
+     "nesne_boy": 1.15,
+     "tepki": "merakli"
+    },
+    {
+     "kim": "bora",
+     "metin": "Eee, maskeyi unutmadılar mı yani?",
+     "duygu": "merakli",
+     "hareket": "dusun",
+     "kamera": "yakin",
+     "tepki": "mutlu"
+    },
+    {
+     "kim": "defne",
+     "metin": "Yıllar sonra bile, o maskeyi görünce bağırdılar!",
+     "duygu": "saskin",
+     "hareket": "isaret",
+     "kamera": [
+      "yorunge",
+      "genis"
+     ],
+     "vurgu": "Yıllar sonra",
+     "tepki": "korku"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "teras",
+   "zaman": "aksam",
+   "oyuncular": [
+    {
+     "id": "bora",
+     "x": -0.43,
+     "yon": 22
+    },
+    {
+     "id": "defne",
+     "x": 0.45,
+     "yon": -22
+    }
+   ],
+   "direkler": [
+    {
+     "x": 0,
+     "z": -0.75,
+     "h": 1.28,
+     "w": 2.4,
+     "renk": "#3a2c26"
+    }
+   ],
+   "kargalar": [
+    {
+     "x": -0.03,
+     "y": 1.28,
+     "z": -0.75,
+     "yon": -10,
+     "gak": [
+      2.3
+     ]
+    },
+    {
+     "x": -0.24,
+     "y": 1.28,
+     "z": -0.75,
+     "yon": 25,
+     "gel": [
+      1.9,
+      2.9,
+      [
+       -1.6,
+       2.4,
+       -1.4
+      ],
+      [
+       -0.7,
+       1.9,
+       -0.9
+      ]
+     ],
+     "gak": [
+      4.6
+     ]
+    },
+    {
+     "x": 0.31,
+     "y": 1.28,
+     "z": -0.75,
+     "yon": -30,
+     "gel": [
+      2.6,
+      3.6,
+      [
+       1.6,
+       2.5,
+       -1.4
+      ],
+      [
+       0.8,
+       1.9,
+       -0.9
+      ]
+     ],
+     "gak": [
+      5.0
+     ]
+    },
+    {
+     "x": -0.8,
+     "y": 1.28,
+     "z": -0.75,
+     "yon": 35,
+     "gel": [
+      3.4,
+      4.4,
+      [
+       -2,
+       2.2,
+       -1.4
+      ],
+      [
+       -1.2,
+       1.8,
+       -0.9
+      ]
+     ],
+     "gak": [
+      6.2
+     ]
+    },
+    {
+     "x": 0.84,
+     "y": 1.28,
+     "z": -0.75,
+     "yon": -35,
+     "gel": [
+      3.8,
+      4.8,
+      [
+       2,
+       2.2,
+       -1.4
+      ],
+      [
+       1.3,
+       1.8,
+       -0.9
+      ]
+     ],
+     "gak": [
+      6.5
+     ]
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "bora",
+     "metin": "Aman canım, alt tarafı bir karga!",
+     "duygu": "alayci",
+     "hareket": "hayir",
+     "kamera": "orta",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "defne",
+     "metin": "Keşke! Olayı görmeyen kargalar da, ötekilerden öğreniyor.",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": [
+      "ikili",
+      "tepe"
+     ],
+     "vurgu": "Birbirinden öğreniyorlar",
+     "tepki": "korku"
+    },
+    {
+     "kim": "bora",
+     "metin": "Yani beni bütün mahalleye anlatmış!",
+     "duygu": "korku",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "sars": true,
+     "tepki": "mutlu",
+     "hareketler": {
+      "defne": "gul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "pazar",
+   "zaman": "gunduz",
+   "son_bekle": 0.35,
+   "oyuncular": [
+    {
+     "id": "bora2",
+     "x": -0.42,
+     "yon": 20
+    },
+    {
+     "id": "defne",
+     "x": 0.46,
+     "yon": -24
+    }
+   ],
+   "kargalar": [
+    {
+     "bag": "bora2",
+     "x": 0,
+     "y": 0.345,
+     "z": 0.0,
+     "yon": 15,
+     "gel": [
+      3.6,
+      4.9,
+      [
+       1.5,
+       2.7,
+       -0.9
+      ],
+      [
+       0.5,
+       2.45,
+       -0.2
+      ]
+     ],
+     "gak": [
+      7.86,
+      8.28
+     ]
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "bora2",
+     "metin": "Şapka, gözlük, palto! Artık beni tanıyamaz.",
+     "duygu": "alayci",
+     "hareket": "anlat",
+     "kamera": "itme",
+     "tepki": "alayci",
+     "vurgu": "Yeni kılık"
+    },
+    {
+     "kim": "defne",
+     "metin": "Deneyde kıyafet değişince de kanmamışlar.",
+     "duygu": "mutlu",
+     "hareket": "omuzsilk",
+     "kamera": "ikili",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "bora2",
+     "metin": "Karga Hanım, özür dilesem, barışır mıyız?",
+     "duygu": "uzgun",
+     "hareket": "dur",
+     "kamera": "orta",
+     "bekle": 0.95,
+     "tepki": "mutlu"
+    },
+    {
+     "kim": "defne",
+     "metin": "Bence bu, unutmadım demek!",
+     "duygu": "mutlu",
+     "hareket": "gul",
+     "kamera": "genis",
+     "tepki": "uzgun"
+    }
+   ]
+  }
+ ]
+}

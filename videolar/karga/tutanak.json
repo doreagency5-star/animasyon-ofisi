@@ -1,0 +1,198 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Kargaların yüz tanıması hem hikaye hem bilgi."
+    },
+    {
+     "ajan": "A014",
+     "tur": "oneri",
+     "soz": "Kapıdan geçince unutmak herkesin yaşadığı şey."
+    },
+    {
+     "no": "i",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Kapı etkisi sonraki çalışmalarda her koşulda çıkmamış, ilk videomuz da beyindi."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A031",
+     "tur": "cozum",
+     "soz": "Kapı elendi; karga deneyi üç kaynakta aynı anlatılıyor."
+    }
+   ],
+   "karar": "Karga ve maske deneyi."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Bir soruyla açalım."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Karga adamın üstüne uçarak girsin."
+    },
+    {
+     "no": "i",
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Soru ilk videoda, sessiz hareket son videoda kullanıldı."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "Karga sesi ve uçuşla açılıyor, adam irkiliyor."
+    }
+   ],
+   "karar": "Gaklama, dalış, irkilme."
+  },
+  {
+   "konu": "En riskli bilgi",
+   "konusmalar": [
+    {
+     "ajan": "A047",
+     "tur": "oneri",
+     "soz": "Kargalar on yedi yıl kin tutar diyelim."
+    },
+    {
+     "ajan": "A051",
+     "tur": "oneri",
+     "soz": "Şapka takmak da işe yaramadı diyelim."
+    },
+    {
+     "no": "i",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "On yedi yıl ve şapka okuduğumuz kaynaklarda yok; kıyafet var, süre yaklaşık yedi yıl."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "'Yıllar sonra bile' ve 'kıyafet değişince de' yazıldı; tür açıklamada belirtildi."
+    }
+   ],
+   "karar": "Yalnız kaynaklı bilgiler kaldı."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Karga affetsin."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "Adam kılık değiştirsin, karga şapkasına konsun."
+    },
+    {
+     "no": "i",
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "Affetme uydurma bir bilim iddiası gibi anlaşılır."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Karga yalnız gaklıyor, Defne şaka olarak çeviriyor."
+    }
+   ],
+   "karar": "Kılık değiştirme ve 'unutmadım' şakası."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Zamana bağlı değil."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "İlk hayvan videosu."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Her bilgi en az iki kaynağa ya da ana haber kaynağına dayanıyor."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "Final konuyu kapatıyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "Karakterler yeni."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört yeni mekan."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Gündüz ve gün batımı ayrı."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Açılar çeşitli."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Uçan ve konan kargalar yeni."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Anlaşılırlık yüzde 90 üstü."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Gerilim müziği şakayı destekliyor."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Yaşayan kişi ve marka yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Boş yayın saati var."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: hayvan karakter ve sesle açılış."
+  }
+ }
+}

@@ -4,3 +4,5 @@
 - 2026-12-28 gidiklama: gizli (private) yayınlandı, Metricool'da henüz izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: kalkalim, komedi türü, saat yazılarıyla ilerleyen döngülü final, 31,8 sn.
 
 - 2026-12-29 kalkalim: herkese açık yayınlandı, Metricool'da henüz izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: bezelye, tarih türü, konuşmadan önce hareketle açılış, başa dönen son cümle, 33,9 sn.
+
+- 2026-12-30 bezelye: herkese açık yayınlandı, Metricool'da henüz video izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: karga, bilgi türü, hayvan karakter ve karga sesiyle açılış, 38,9 sn.

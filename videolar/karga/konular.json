@@ -1,0 +1,72 @@
+[
+ {
+  "konu": "Kargalar yüzünü yıllarca unutmaz: Seattle maske deneyi",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 10,
+   "ozgunluk": 7,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 87.6,
+  "elendi": null
+ },
+ {
+  "konu": "Kapıdan geçince neden unuturuz?",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 7,
+   "gorsellik": 8,
+   "ozgunluk": 6,
+   "kanit": 6,
+   "guvenlik": 10
+  },
+  "toplam": 79.4,
+  "elendi": null
+ },
+ {
+  "konu": "İneklerin en yakın arkadaşı olur mu?",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 6,
+   "kanit": 6,
+   "guvenlik": 10
+  },
+  "toplam": 74.4,
+  "elendi": null
+ },
+ {
+  "konu": "Vombatın küp şeklindeki dışkısı",
+  "puan": {
+   "merak": 8,
+   "paylasim": 8,
+   "duygu": 5,
+   "gorsellik": 6,
+   "ozgunluk": 5,
+   "kanit": 9,
+   "guvenlik": 9
+  },
+  "toplam": 69.6,
+  "elendi": null
+ },
+ {
+  "konu": "Parmaklar suda neden buruşur?",
+  "puan": {
+   "merak": 8,
+   "paylasim": 7,
+   "duygu": 5,
+   "gorsellik": 7,
+   "ozgunluk": 4,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 68.4,
+  "elendi": null
+ }
+]
