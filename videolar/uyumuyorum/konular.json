@@ -1,0 +1,86 @@
+[
+ {
+  "konu": "Uyumuyorum, gözümü dinlendiriyorum: yılbaşı gecesi uyuyan baba",
+  "puan": {
+   "merak": 8,
+   "paylasim": 10,
+   "duygu": 9,
+   "gorsellik": 10,
+   "ozgunluk": 7,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 89.4,
+  "elendi": null
+ },
+ {
+  "konu": "Beş dakikaya oradayım diyen arkadaş",
+  "puan": {
+   "merak": 7,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 5,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 78.0,
+  "elendi": null
+ },
+ {
+  "konu": "Annenin telefonda bağırarak konuşması",
+  "puan": {
+   "merak": 7,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 6,
+   "ozgunluk": 5,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 75.2,
+  "elendi": null
+ },
+ {
+  "konu": "Tombalada hep aynı kişinin kazanması",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 7,
+   "ozgunluk": 6,
+   "kanit": 10,
+   "guvenlik": 8
+  },
+  "toplam": 73.4,
+  "elendi": null
+ },
+ {
+  "konu": "Kumandayı arayan ailenin kumandayı bulamaması",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 7,
+   "ozgunluk": 5,
+   "kanit": 10,
+   "guvenlik": 10
+  },
+  "toplam": 73.2,
+  "elendi": null
+ },
+ {
+  "konu": "Yeni yıl kararları ikinci gün biter",
+  "puan": {
+   "merak": 7,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 7,
+   "ozgunluk": 4,
+   "kanit": 10,
+   "guvenlik": 9
+  },
+  "toplam": 71.2,
+  "elendi": null
+ }
+]

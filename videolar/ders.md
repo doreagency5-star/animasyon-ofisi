@@ -6,3 +6,5 @@
 - 2026-12-29 kalkalim: herkese açık yayınlandı, Metricool'da henüz izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: bezelye, tarih türü, konuşmadan önce hareketle açılış, başa dönen son cümle, 33,9 sn.
 
 - 2026-12-30 bezelye: herkese açık yayınlandı, Metricool'da henüz video izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: karga, bilgi türü, hayvan karakter ve karga sesiyle açılış, 38,9 sn.
+
+- 2026-12-31 karga: herkese açık yayınlandı, Metricool'da henüz video izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: uyumuyorum, komedi türü, yılbaşı gününe uygun konu, horlamayla açılış ve sonda geri dönen aynı cümle, 34,3 sn.

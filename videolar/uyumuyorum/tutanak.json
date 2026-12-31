@@ -1,0 +1,198 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A016",
+     "tur": "oneri",
+     "soz": "Yayın 31 Aralık 18.00, yılbaşı gecesine denk geliyor."
+    },
+    {
+     "ajan": "A067",
+     "tur": "oneri",
+     "soz": "Televizyon karşısında uyuyup uyumadığını söyleyen baba her evde var."
+    },
+    {
+     "no": "i",
+     "ajan": "A017",
+     "tur": "itiraz",
+     "soz": "Yalnız yılbaşına bağlı video yarın ölür."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Espri televizyon üstüne kurulu; yılbaşı yalnız fon, yılın her günü izlenir."
+    }
+   ],
+   "karar": "Uyuyan baba, yılbaşı gecesi."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Horlama sesi ve uçuşan Z harfleriyle açalım."
+    },
+    {
+     "ajan": "A021",
+     "tur": "oneri",
+     "soz": "Soruyla açalım."
+    },
+    {
+     "no": "i",
+     "ajan": "A061",
+     "tur": "itiraz",
+     "soz": "Uzun horlama kaydırtır."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A110",
+     "tur": "cozum",
+     "soz": "Horlama yarım saniyede kesiliyor, söz hemen giriyor."
+    }
+   ],
+   "karar": "Horlama, hemen ardından \"kapatayım\"."
+  },
+  {
+   "konu": "En riskli nokta",
+   "konusmalar": [
+    {
+     "ajan": "A054",
+     "tur": "oneri",
+     "soz": "Babayı şakayla suyla ıslatsınlar."
+    },
+    {
+     "ajan": "A055",
+     "tur": "oneri",
+     "soz": "Her mekanda uyku bahanesi değişsin."
+    },
+    {
+     "no": "i",
+     "ajan": "A157",
+     "tur": "itiraz",
+     "soz": "Kalkalım videosu da misafirlik ve saat yazılarıyla mekan değiştiriyordu, benzemesin; ıslatma da kırıcı."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A003",
+     "tur": "cozum",
+     "soz": "Saat yazısı ve ıslatma yok; asansör, balkon ve meydan yeni, espri tek cümlenin geri dönmesine dayanıyor."
+    }
+   ],
+   "karar": "Bahaneler değişiyor, kimse küçük düşmüyor."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Aynı cümleyle uyansın: Kapatma, izliyorum onu."
+    },
+    {
+     "ajan": "A057",
+     "tur": "oneri",
+     "soz": "Son karede yine uyusun, başa bağlansın."
+    },
+    {
+     "no": "i",
+     "ajan": "A064",
+     "tur": "itiraz",
+     "soz": "Yalnız espriyle biterse soğuk kalır."
+    },
+    {
+     "cevap": "i",
+     "ajan": "A053",
+     "tur": "cozum",
+     "soz": "Kızı \"sen gözünü dinlendir\" diyerek sevgiyle kapatıyor."
+    }
+   ],
+   "karar": "Geri dönen espri, sıcak kapanış, döngü."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Yayın gününe uyuyor, sonra da izlenir."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "Türkçede tanıdık söz, bizim kurgumuz özgün."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Kurgu olduğu açıklamada yazıyor."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler en çok sekiz kelime."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "İzleyici kendi babasını görür."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "Üç yeni karakter."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört yeni mekan."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Televizyon ışığı, kar ve fişek ışığı farklı."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "On farklı çekim açısı."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Uyku duruşu ve ani uyanış yeni."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Ölçüm ses üretiminde yapılacak."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Komedi müziği, horlama ve fişek efekti."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Yaşayan kişi, marka, inanç konusu yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "18.00 yuvası boş."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: güne uygun konu ve tekrar eden espri."
+  }
+ }
+}

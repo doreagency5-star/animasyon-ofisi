@@ -1,0 +1,689 @@
+{
+ "baslik": "Uyumuyorum, gözümü dinlendiriyorum",
+ "tur": "kurgu",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "komedi",
+ "muzik_tohum": 93,
+ "deneme": 10,
+ "kapak": {
+  "yazi": "Uyumuyorum ki!",
+  "an": 13.0
+ },
+ "karakterler": {
+  "baba": {
+   "ten": "#d79b74",
+   "sac": "#8a8078",
+   "sac_stil": "kel",
+   "kas": "#6d645c",
+   "biyik": "#77706a",
+   "ust": "#a9c0d8",
+   "ceket": "#7d2438",
+   "alt": "#5a5f6b",
+   "kot": false,
+   "ayakkabi": "#8a5a34",
+   "goz": "#4a3521",
+   "parti": "#d9382f",
+   "boy": 1.0,
+   "tohum": 41,
+   "ses": 9,
+   "yuz": {
+    "cene": 1.0,
+    "burun": 1.5,
+    "yanak": 1.1,
+    "dudak": 0.6,
+    "kas": 1.0,
+    "yasli": 0.7
+   }
+  },
+  "elif": {
+   "kadin": true,
+   "ten": "#eab691",
+   "sac": "#16110f",
+   "sac_stil": "uzun",
+   "ust": "#8a72cf",
+   "alt": "#2f3a55",
+   "ayakkabi": "#e8dcc6",
+   "goz": "#3a2a1a",
+   "dudak": "#c44a5c",
+   "bere": "#efe6d6",
+   "bere_serit": "#e58aa6",
+   "ponpon": "#e58aa6",
+   "kumanda": true,
+   "kumas": "orme",
+   "boy": 0.95,
+   "tohum": 44,
+   "ses": 1,
+   "yuz": {
+    "cene": 0.35,
+    "burun": 0.45,
+    "yanak": 1.0,
+    "dudak": 0.95,
+    "kas": 0.35
+   }
+  },
+  "mert": {
+   "ten": "#c58a62",
+   "sac": "#6b3d1e",
+   "sac_stil": "kisa",
+   "ust": "#e6dcc6",
+   "kapuson": true,
+   "alt": "#3f5a4c",
+   "kot": false,
+   "ayakkabi": "#d9583a",
+   "goz": "#4f6a3a",
+   "atki": "#e2a21c",
+   "boy": 1.05,
+   "tohum": 47,
+   "ses": 7,
+   "yuz": {
+    "cene": 0.6,
+    "burun": 0.9,
+    "yanak": 0.4,
+    "dudak": 0.7,
+    "kas": 0.8
+   }
+  }
+ },
+ "efektler": [
+  {
+   "sahne": "s1",
+   "t": 0.0,
+   "ad": "horla",
+   "g": 1.1
+  },
+  {
+   "sahne": "s2",
+   "t": 5.25,
+   "ad": "horla",
+   "g": 0.45
+  },
+  {
+   "sahne": "s3",
+   "t": 0.0,
+   "ad": "ding",
+   "g": 0.6
+  },
+  {
+   "sahne": "s3",
+   "t": 5.95,
+   "ad": "horla",
+   "g": 0.45
+  },
+  {
+   "sahne": "s4",
+   "t": 2.2,
+   "ad": "horla",
+   "g": 0.5
+  },
+  {
+   "sahne": "s4",
+   "t": 10.3,
+   "ad": "horla",
+   "g": 0.9
+  },
+  {
+   "sahne": "s4",
+   "t": 0.75,
+   "ad": "fisek",
+   "g": 0.55
+  },
+  {
+   "sahne": "s4",
+   "t": 1.69,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 2.63,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 3.57,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 4.51,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 5.45,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 6.39,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 7.33,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 8.27,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 9.21,
+   "ad": "fisek",
+   "g": 0.28
+  },
+  {
+   "sahne": "s4",
+   "t": 10.15,
+   "ad": "fisek",
+   "g": 0.28
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "tvsalon",
+   "zaman": "gece",
+   "ic": true,
+   "tv": true,
+   "bas_bekle": 0.55,
+   "oyuncular": [
+    {
+     "id": "baba",
+     "x": -0.38,
+     "yon": 12,
+     "otur": true,
+     "koltuk": "#2f6f73",
+     "z": -0.15
+    },
+    {
+     "id": "elif",
+     "x": 0.5,
+     "yon": -22,
+     "z": 0.02
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "elif",
+     "metin": "Babam uyumuş. Televizyonu kapatayım.",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": [
+      "ikili",
+      "yakin"
+     ],
+     "odak": "baba",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    },
+    {
+     "kim": "baba",
+     "metin": "Kapatma! İzliyorum onu!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "sars": true,
+     "tepki": "saskin"
+    },
+    {
+     "kim": "elif",
+     "metin": "Baba, horluyordun!",
+     "duygu": "alayci",
+     "hareket": "omuzsilk",
+     "kamera": "orta",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "baba",
+     "metin": "Ne horlaması? Gözümü dinlendiriyorum!",
+     "duygu": "kizgin",
+     "hareket": "hayir",
+     "kamera": [
+      "alcak"
+     ],
+     "tepki": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "balkon",
+   "zaman": "gece",
+   "kar": 260,
+   "oyuncular": [
+    {
+     "id": "mert",
+     "x": -0.6,
+     "yon": 24
+    },
+    {
+     "id": "baba",
+     "x": 0.02,
+     "yon": 2,
+     "z": -0.1
+    },
+    {
+     "id": "elif",
+     "x": 0.62,
+     "yon": -24
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "mert",
+     "metin": "Yılbaşı bu baba! Soğuk hava uykunu açar.",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": [
+      "genis",
+      "yakin"
+     ],
+     "vurgu": "Yılbaşı gecesi",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    },
+    {
+     "kim": "baba",
+     "metin": "Uykum yok ki. Karın sesini dinliyorum.",
+     "duygu": "uyku",
+     "hareket": "uyu",
+     "kamera": "itme",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "elif",
+     "metin": "Baba, karın sesi olmaz!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "orta",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "asansor",
+   "zaman": "gece",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "elif",
+     "x": -0.56,
+     "yon": 22
+    },
+    {
+     "id": "baba",
+     "x": 0.0,
+     "yon": 0,
+     "z": -0.12
+    },
+    {
+     "id": "mert",
+     "x": 0.58,
+     "yon": -22
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "elif",
+     "metin": "Meydana iniyoruz. Orada uyuyamazsın!",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": "ikili",
+     "odak": "baba",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    },
+    {
+     "kim": "baba",
+     "metin": "Ne uyuması? Kapının açılmasını bekliyorum.",
+     "duygu": "uyku",
+     "hareket": "uyu",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "mert",
+     "metin": "Kapı üç kere açıldı baba.",
+     "duygu": "uzgun",
+     "hareket": "omuzsilk",
+     "kamera": "yorunge",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "meydan",
+   "zaman": "gece",
+   "kar": 170,
+   "son_bekle": 0.55,
+   "oyuncular": [
+    {
+     "id": "mert",
+     "x": -0.62,
+     "yon": 22
+    },
+    {
+     "id": "baba",
+     "x": 0.0,
+     "yon": 0,
+     "z": -0.1
+    },
+    {
+     "id": "elif",
+     "x": 0.62,
+     "yon": -22
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "elif",
+     "metin": "Yeni yıl geldi! Mutlu yıllar!",
+     "duygu": "mutlu",
+     "hareket": "sevin",
+     "kamera": [
+      "genis"
+     ],
+     "vurgu": "3, 2, 1...",
+     "odak": "baba",
+     "hareketler": {
+      "baba": "uyu",
+      "mert": "sevin"
+     },
+     "duygular": {
+      "baba": "uyku",
+      "mert": "mutlu"
+     }
+    },
+    {
+     "kim": "mert",
+     "metin": "Olamaz! Havai fişeğe bile uyanmadı!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "orta",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    },
+    {
+     "kim": "elif",
+     "metin": "Dur, ben hallederim. Televizyonu kapatıyorum!",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": [
+      "yakin",
+      "ikili"
+     ],
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    },
+    {
+     "kim": "baba",
+     "metin": "Kapatma! İzliyorum onu!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "sars": true,
+     "tepki": "mutlu",
+     "hareketler": {
+      "mert": "gul",
+      "elif": "gul"
+     }
+    },
+    {
+     "kim": "elif",
+     "metin": "Mutlu yıllar baba. Sen gözünü dinlendir.",
+     "duygu": "mutlu",
+     "hareket": "gul",
+     "kamera": [
+      "ikili",
+      "itme"
+     ],
+     "odak": "baba",
+     "hareketler": {
+      "baba": "uyu"
+     },
+     "duygular": {
+      "baba": "uyku"
+     }
+    }
+   ],
+   "havai": [
+    {
+     "t": 0.75,
+     "x": -1.0,
+     "y": 4.3,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#ffb13b"
+    },
+    {
+     "t": 1.22,
+     "x": 1.15,
+     "y": 4.1,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#ff4f6d"
+    },
+    {
+     "t": 1.69,
+     "x": 0.2,
+     "y": 4.5,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#5ad1ff"
+    },
+    {
+     "t": 2.16,
+     "x": -1.5,
+     "y": 3.7,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#9dff7a"
+    },
+    {
+     "t": 2.63,
+     "x": 1.6,
+     "y": 4.9,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#d58bff"
+    },
+    {
+     "t": 3.1,
+     "x": -0.3,
+     "y": 3.8,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#ffe07a"
+    },
+    {
+     "t": 3.57,
+     "x": -1.0,
+     "y": 4.3,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#ffb13b"
+    },
+    {
+     "t": 4.04,
+     "x": 1.15,
+     "y": 4.1,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#ff4f6d"
+    },
+    {
+     "t": 4.51,
+     "x": 0.2,
+     "y": 4.5,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#5ad1ff"
+    },
+    {
+     "t": 4.98,
+     "x": -1.5,
+     "y": 3.7,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#9dff7a"
+    },
+    {
+     "t": 5.45,
+     "x": 1.6,
+     "y": 4.9,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#d58bff"
+    },
+    {
+     "t": 5.92,
+     "x": -0.3,
+     "y": 3.8,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#ffe07a"
+    },
+    {
+     "t": 6.39,
+     "x": -1.0,
+     "y": 4.3,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#ffb13b"
+    },
+    {
+     "t": 6.86,
+     "x": 1.15,
+     "y": 4.1,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#ff4f6d"
+    },
+    {
+     "t": 7.33,
+     "x": 0.2,
+     "y": 4.5,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#5ad1ff"
+    },
+    {
+     "t": 7.8,
+     "x": -1.5,
+     "y": 3.7,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#9dff7a"
+    },
+    {
+     "t": 8.27,
+     "x": 1.6,
+     "y": 4.9,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#d58bff"
+    },
+    {
+     "t": 8.74,
+     "x": -0.3,
+     "y": 3.8,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#ffe07a"
+    },
+    {
+     "t": 9.21,
+     "x": -1.0,
+     "y": 4.3,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#ffb13b"
+    },
+    {
+     "t": 9.68,
+     "x": 1.15,
+     "y": 4.1,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#ff4f6d"
+    },
+    {
+     "t": 10.15,
+     "x": 0.2,
+     "y": 4.5,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#5ad1ff"
+    },
+    {
+     "t": 10.62,
+     "x": -1.5,
+     "y": 3.7,
+     "z": -6.0,
+     "r": 1.25,
+     "renk": "#9dff7a"
+    },
+    {
+     "t": 11.09,
+     "x": 1.6,
+     "y": 4.9,
+     "z": -6.0,
+     "r": 1.0,
+     "renk": "#d58bff"
+    },
+    {
+     "t": 11.56,
+     "x": -0.3,
+     "y": 3.8,
+     "z": -6.0,
+     "r": 1.4,
+     "renk": "#ffe07a"
+    }
+   ]
+  }
+ ]
+}
