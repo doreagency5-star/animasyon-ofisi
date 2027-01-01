@@ -8,3 +8,6 @@
 - 2026-12-30 bezelye: herkese açık yayınlandı, Metricool'da henüz video izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: karga, bilgi türü, hayvan karakter ve karga sesiyle açılış, 38,9 sn.
 
 - 2026-12-31 karga: herkese açık yayınlandı, Metricool'da henüz video izlenme verisi yok; sonuç çıkarılamadı. Sıradaki deney: uyumuyorum, komedi türü, yılbaşı gününe uygun konu, horlamayla açılış ve sonda geri dönen aynı cümle, 34,3 sn.
+
+
+- 2027-01-01 uyumuyorum: yayınlanmadı; Metricool ücretsiz hesabın ayda 4 YouTube videosu sınırına takıldı. Video izlenme verisi yine yok; sonuç çıkarılamadı. Sıradaki deney: maraton, tarih türü, çelişkili ilk görüntü (arabadaki koşucu) ve enerjik müzik, 30,9 sn.

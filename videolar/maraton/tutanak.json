@@ -1,0 +1,198 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Maratonu arabayla giden koşucu tek cümlede anlaşılıyor."
+    },
+    {
+     "ajan": "A014",
+     "tur": "oneri",
+     "soz": "Makasçı babun Jack de çok sevimli."
+    },
+    {
+     "no": "i1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Babunun hiç hata yapmadığı iddiası tek bir anlatıya dayanıyor olabilir."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A031",
+     "tur": "cozum",
+     "soz": "Babun elendi; Lorz'un arabası, cezası ve Boston zaferi birden çok kaynakta var."
+    }
+   ],
+   "karar": "Fred Lorz, 1904 maratonu."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Yarış tabancasıyla başlayalım."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Koşucu arabadan öbür koşuculara el sallasın."
+    },
+    {
+     "no": "i1",
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Tabanca sıradan bir yarış açılışı, merak uyandırmıyor."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "İlk karede göğüs numaralı koşucu arabada; çelişki hemen görülüyor."
+    }
+   ],
+   "karar": "Korna, el sallama ve 'kolay gelsin'."
+  },
+  {
+   "konu": "En riskli bilgi",
+   "konusmalar": [
+    {
+     "ajan": "A047",
+     "tur": "oneri",
+     "soz": "Çelenk takılırken yakalandı diyelim."
+    },
+    {
+     "ajan": "A051",
+     "tur": "oneri",
+     "soz": "14 kilometre, 18 kilometre ve ceza bilgisini verelim."
+    },
+    {
+     "no": "i1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Çelenk okunan kaynaklarda yok; cezanın kalkış biçimi de kaynakta farklı anlatılıyor."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Çelenk çıktı. Yalnız 'cezası kalktı' deniyor; Clara'nın kurgu olduğu açıklamada yazıyor."
+    }
+   ],
+   "karar": "Yalnız kaynaklarda geçen bilgiler kaldı."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Men cezasıyla bitsin."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "Boston zaferi ve 'araba nerede' şakasıyla bitsin."
+    },
+    {
+     "no": "i1",
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "Cezayla biterse hikaye yarım kalır ve Lorz'a haksızlık olur."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Ertesi yıl gerçekten koşup kazandığı gösteriliyor, son şaka başa bağlanıyor."
+    }
+   ],
+   "karar": "Boston zaferi ve 'Vallahi koştum'."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Zamana bağlı değil."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "Sıra tarih türünde."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Ana bilgiler birden çok kaynakta."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "Final başa bağlanıyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "Şort, numara ve şapkalarla yeni karakterler."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Dört yeni mekan."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Yol, çiftlik, stadyum ve akşam ışığı ayrı."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Açılar çeşitli."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Koşma, el sallama ve sürüş hareketi yeni."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Anlaşılırlık yüzde 90 üstü."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Enerjik müzik ilk kez deneniyor."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 60 karakterin altında ve dürüst."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Yaşayan kişi ve marka yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Boş yayın saati var."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: çelişkili ilk görüntü."
+  }
+ }
+}

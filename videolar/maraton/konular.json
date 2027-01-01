@@ -1,0 +1,72 @@
+[
+ {
+  "konu": "1904 maratonunu arabayla bitiren Fred Lorz",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 9,
+   "ozgunluk": 7,
+   "kanit": 9,
+   "guvenlik": 10
+  },
+  "toplam": 86.2,
+  "elendi": null
+ },
+ {
+  "konu": "Demiryolunda makasçılık yapan babun Jack",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 6,
+   "kanit": 7,
+   "guvenlik": 9
+  },
+  "toplam": 81.2,
+  "elendi": null
+ },
+ {
+  "konu": "11 yaşındaki çocuğun yanlışlıkla bulduğu buzlu çubuk",
+  "puan": {
+   "merak": 7,
+   "paylasim": 7,
+   "duygu": 7,
+   "gorsellik": 6,
+   "ozgunluk": 5,
+   "kanit": 7,
+   "guvenlik": 9
+  },
+  "toplam": 67.0,
+  "elendi": null
+ },
+ {
+  "konu": "Cebinde eriyen çikolatayla bulunan mikrodalga",
+  "puan": {
+   "merak": 7,
+   "paylasim": 7,
+   "duygu": 5,
+   "gorsellik": 6,
+   "ozgunluk": 4,
+   "kanit": 8,
+   "guvenlik": 9
+  },
+  "toplam": 63.2,
+  "elendi": null
+ },
+ {
+  "konu": "Napolyon'a saldıran tavşanlar",
+  "puan": {
+   "merak": 8,
+   "paylasim": 8,
+   "duygu": 7,
+   "gorsellik": 8,
+   "ozgunluk": 5,
+   "kanit": 4,
+   "guvenlik": 7
+  },
+  "toplam": 70.4,
+  "elendi": "kanıt"
+ }
+]

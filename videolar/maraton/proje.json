@@ -1,0 +1,447 @@
+{
+ "baslik": "Maratonu arabayla bitiren koşucu",
+ "tur": "bilgi",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "enerji",
+ "muzik_tohum": 1904,
+ "muzik_ses": 0.4,
+ "kapak": {
+  "yazi": "Maratona arabayla gitti",
+  "an": 1.2
+ },
+ "karakterler": {
+  "fred": {
+   "ten": "#dba07c",
+   "sac": "#9a6a34",
+   "sac_stil": "kisa",
+   "ust": "#2f7a4f",
+   "alt": "#e6dcc4",
+   "kot": false,
+   "kisakol": true,
+   "sort": true,
+   "numara": "31",
+   "ayakkabi": "#4a2f20",
+   "goz": "#3f6f8a",
+   "boy": 1.0,
+   "tohum": 41,
+   "ses": 5,
+   "yuz": {
+    "cene": 0.9,
+    "burun": 1.3,
+    "yanak": 0.3,
+    "dudak": 0.5,
+    "kas": 0.8
+   }
+  },
+  "fred2": {
+   "ten": "#dba07c",
+   "sac": "#9a6a34",
+   "sac_stil": "kisa",
+   "ust": "#2b5f9e",
+   "alt": "#e6dcc4",
+   "kot": false,
+   "kisakol": true,
+   "sort": true,
+   "numara": "12",
+   "ayakkabi": "#4a2f20",
+   "goz": "#3f6f8a",
+   "boy": 1.0,
+   "tohum": 41,
+   "ses": 5,
+   "yuz": {
+    "cene": 0.9,
+    "burun": 1.3,
+    "yanak": 0.3,
+    "dudak": 0.5,
+    "kas": 0.8
+   }
+  },
+  "surucu": {
+   "ten": "#c08a64",
+   "sac": "#20140f",
+   "sac_stil": "kisa",
+   "sakal": true,
+   "ust": "#e8dcc2",
+   "ceket": "#7a5230",
+   "alt": "#3c3630",
+   "kot": false,
+   "sapka": "kasket",
+   "sapka_renk": "#5e4630",
+   "ayakkabi": "#2a1c14",
+   "goz": "#4a2f1c",
+   "boy": 1.0,
+   "tohum": 52,
+   "ses": 7,
+   "yuz": {
+    "cene": 1.3,
+    "burun": 0.8,
+    "yanak": 0.9,
+    "dudak": 0.7,
+    "kas": 1.1
+   }
+  },
+  "hakem": {
+   "ten": "#e3ae90",
+   "sac": "#b9b4aa",
+   "sac_stil": "kisa",
+   "sakal": true,
+   "ust": "#efe9dc",
+   "ceket": "#2c3550",
+   "kravat": "#a8322c",
+   "alt": "#3a3d4a",
+   "kot": false,
+   "sapka": "melon",
+   "sapka_renk": "#25262e",
+   "ayakkabi": "#1c1a1a",
+   "goz": "#5a6a70",
+   "boy": 1.03,
+   "tohum": 63,
+   "ses": 9,
+   "yuz": {
+    "cene": 0.6,
+    "burun": 1.5,
+    "yanak": 1.0,
+    "dudak": 0.3,
+    "kas": 1.2,
+    "yasli": 0.8
+   }
+  },
+  "clara": {
+   "kadin": true,
+   "ten": "#8f5a3c",
+   "sac": "#1c1210",
+   "sac_stil": "topuz",
+   "ust": "#f2e7d0",
+   "ceket": "#c4672c",
+   "alt": "#5a3350",
+   "kot": false,
+   "sapka": "hasir",
+   "sapka_renk": "#e2c27e",
+   "ayakkabi": "#33211a",
+   "goz": "#3a2214",
+   "dudak": "#a8404a",
+   "boy": 0.95,
+   "tohum": 74,
+   "ses": 1,
+   "yuz": {
+    "cene": 0.1,
+    "burun": 0.9,
+    "yanak": 1.1,
+    "dudak": 1.3,
+    "kas": 0.3
+   }
+  }
+ },
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "tozluyol",
+   "zaman": "gunduz",
+   "araba": true,
+   "kayan": 0.03,
+   "duman": [
+    {
+     "x": -0.9,
+     "y": 0.3,
+     "z": -0.6,
+     "renk": "#e9c894",
+     "boy": 1.1
+    },
+    {
+     "x": 0.9,
+     "y": 0.3,
+     "z": -0.6,
+     "renk": "#e9c894",
+     "boy": 1.1
+    }
+   ],
+   "oyuncular": [
+    {
+     "id": "fred",
+     "x": -0.33,
+     "y": 0.34,
+     "yon": 10,
+     "otur": true
+    },
+    {
+     "id": "surucu",
+     "x": 0.33,
+     "y": 0.34,
+     "yon": -10,
+     "otur": true
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "fred",
+     "metin": "Selam çocuklar! Kolay gelsin!",
+     "duygu": "mutlu",
+     "hareket": "elsalla",
+     "kamera": "genis",
+     "hareketler": {
+      "surucu": "surus"
+     },
+     "bekle": 0.25
+    },
+    {
+     "kim": "surucu",
+     "metin": "Fred, sen bu maratonda koşmuyor muydun?",
+     "duygu": "saskin",
+     "hareket": "surus",
+     "kamera": "yakin",
+     "tepki": "alayci",
+     "vurgu": "Yıl 1904"
+    },
+    {
+     "kim": "fred",
+     "metin": "Koşuyordum! Sonra bacaklarım pes etti.",
+     "vurgu": "14. kilometrede",
+     "duygu": "alayci",
+     "hareket": "omuzsilk",
+     "kamera": [
+      "orta",
+      "ikili"
+     ],
+     "hareketler": {
+      "surucu": "surus"
+     },
+     "tepki": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "ciftlik",
+   "zaman": "gunduz",
+   "duman": [
+    {
+     "x": 0.95,
+     "y": 1.05,
+     "z": -1.3,
+     "renk": "#ffffff",
+     "boy": 0.8
+    },
+    {
+     "x": 1.15,
+     "y": 1.05,
+     "z": -1.4,
+     "renk": "#c9ccd0",
+     "boy": 0.7
+    }
+   ],
+   "oyuncular": [
+    {
+     "id": "surucu",
+     "x": -0.43,
+     "yon": 16
+    },
+    {
+     "id": "fred",
+     "x": 0.43,
+     "yon": -16
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "surucu",
+     "metin": "Eyvah! Araba bozuldu.",
+     "duygu": "korku",
+     "hareket": "sasir",
+     "kamera": "genis",
+     "tepki": "saskin",
+     "sars": true
+    },
+    {
+     "kim": "surucu",
+     "metin": "Hay aksi! Ne güzel gidiyorduk!",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": "yakin",
+     "tepki": "merakli",
+     "vurgu": "18 km arabayla"
+    },
+    {
+     "kim": "fred",
+     "metin": "Olsun, ben dinlendim. Gerisini koşarım!",
+     "duygu": "mutlu",
+     "hareket": "sevin",
+     "kamera": [
+      "alcak",
+      "omuz"
+     ],
+     "tepki": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "stadyum",
+   "zaman": "gunduz",
+   "oyuncular": [
+    {
+     "id": "fred",
+     "x": 0,
+     "z": -3.4,
+     "x2": 0,
+     "z2": 0,
+     "sure": 2.0,
+     "yon": 0
+    },
+    {
+     "id": "hakem",
+     "x": -0.8,
+     "yon": 26
+    },
+    {
+     "id": "clara",
+     "x": 0.8,
+     "yon": -26
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "hakem",
+     "metin": "İşte, maratonun birincisi!",
+     "duygu": "mutlu",
+     "hareket": "sevin",
+     "kamera": "genis",
+     "hareketler": {
+      "fred": "kos",
+      "clara": "sevin"
+     },
+     "tepki": "mutlu",
+     "bekle": 0.3
+    },
+    {
+     "kim": "clara",
+     "metin": "Durun! Ben bu adamı arabada gördüm!",
+     "duygu": "kizgin",
+     "hareket": "isaret",
+     "kamera": "yakin",
+     "tepki": "saskin",
+     "sars": true
+    },
+    {
+     "kim": "fred",
+     "metin": "Şey... Ben, şaka yapmıştım!",
+     "duygu": "korku",
+     "hareket": "omuzsilk",
+     "kamera": "itme",
+     "tepki": "kizgin"
+    },
+    {
+     "kim": "hakem",
+     "metin": "Şaka mı? Ömür boyu yarışmak yok sana!",
+     "duygu": "kizgin",
+     "hareket": "hayir",
+     "kamera": [
+      "alcak",
+      "ikili"
+     ],
+     "tepki": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "boston",
+   "zaman": "aksam",
+   "oyuncular": [
+    {
+     "id": "clara",
+     "x": -0.45,
+     "yon": 18
+    },
+    {
+     "id": "fred2",
+     "x": 0.45,
+     "yon": -18
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "clara",
+     "metin": "Ama cezası kalktı. Ertesi yıl Boston'da yarıştı.",
+     "duygu": "merakli",
+     "hareket": "anlat",
+     "kamera": [
+      "yorunge",
+      "ikili"
+     ],
+     "tepki": "mutlu",
+     "vurgu": "Yıl 1905"
+    },
+    {
+     "kim": "fred2",
+     "metin": "Yine birinciyim! Hem de koşarak!",
+     "duygu": "mutlu",
+     "hareket": "sevin",
+     "kamera": "alcak",
+     "tepki": "mutlu"
+    },
+    {
+     "kim": "clara",
+     "metin": "Tebrikler Fred. Peki, araba nerede?",
+     "duygu": "alayci",
+     "hareket": "dusun",
+     "kamera": "yakin",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "fred2",
+     "metin": "Vallahi koştum!",
+     "duygu": "saskin",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "tepki": "alayci",
+     "bekle": 0.35
+    }
+   ]
+  }
+ ],
+ "efektler": [
+  {
+   "s": "s1",
+   "an": 0,
+   "ad": "motor",
+   "sure": 8,
+   "g": 0.35
+  },
+  {
+   "s": "s1",
+   "an": 0.05,
+   "ad": "korna",
+   "g": 0.5
+  },
+  {
+   "s": "s2",
+   "an": 0,
+   "ad": "tis",
+   "sure": 3,
+   "g": 0.3
+  },
+  {
+   "s": "s3",
+   "an": 0,
+   "ad": "kalabalik",
+   "sure": 3.2,
+   "g": 0.8
+  },
+  {
+   "s": "s3",
+   "an": 5.2,
+   "ad": "yuh",
+   "sure": 5,
+   "g": 0.4
+  },
+  {
+   "s": "s4",
+   "an": 4,
+   "ad": "kalabalik",
+   "sure": 3,
+   "g": 0.5
+  }
+ ]
+}
