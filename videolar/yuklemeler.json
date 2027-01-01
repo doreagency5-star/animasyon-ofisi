@@ -55,5 +55,15 @@
   "metricool_uuid": "7664660768640355570",
   "durum": "hata",
   "hata": "Metricool ücretsiz hesap: ayda 4 YouTube videosu sınırı"
+ },
+ {
+  "proje": "maraton",
+  "baslik": "Maratonda arabaya bindi, bitişe birinci geldi",
+  "tarih": "2027-01-01T18:00:00+01:00",
+  "gizlilik": "public",
+  "yol": "metricool",
+  "metricool_id": 497205366,
+  "metricool_uuid": "-2430177246495160834",
+  "durum": "planlandi"
  }
 ]
