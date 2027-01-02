@@ -1,0 +1,144 @@
+{
+ "gecti": true,
+ "video_ozet": "6308db8622f330d35ea81ac3a132c716862d28f4c93c444f3a5c17ef4d0828ba",
+ "olcumler": [
+  {
+   "ad": "Görüntü boyutu",
+   "gecti": true,
+   "deger": "1080x1920",
+   "zorunlu": true
+  },
+  {
+   "ad": "Ses kanalı var",
+   "gecti": true,
+   "deger": "evet",
+   "zorunlu": true
+  },
+  {
+   "ad": "Süre",
+   "gecti": true,
+   "deger": "36.2 sn",
+   "zorunlu": true
+  },
+  {
+   "ad": "Shorts ideal süre 20-60 sn",
+   "gecti": true,
+   "deger": "36.2 sn",
+   "zorunlu": false
+  },
+  {
+   "ad": "Ses düzeyi (-14 ±1,5 LUFS)",
+   "gecti": true,
+   "deger": "-14.6 LUFS",
+   "zorunlu": true
+  },
+  {
+   "ad": "Ses patlaması yok (tepe < -0,5 dB)",
+   "gecti": true,
+   "deger": "-3.9 dB",
+   "zorunlu": true
+  },
+  {
+   "ad": "Siyah kare yok",
+   "gecti": true,
+   "deger": 0,
+   "zorunlu": true
+  },
+  {
+   "ad": "Donmuş görüntü yok",
+   "gecti": true,
+   "deger": 0,
+   "zorunlu": true
+  },
+  {
+   "ad": "Ölü sessizlik yok",
+   "gecti": true,
+   "deger": 0,
+   "zorunlu": true
+  },
+  {
+   "ad": "Ortalama çekim <= 3,5 sn",
+   "gecti": true,
+   "deger": "1.8 sn",
+   "zorunlu": true
+  },
+  {
+   "ad": "En uzun çekim <= 6 sn",
+   "gecti": true,
+   "deger": "3.3 sn",
+   "zorunlu": false
+  },
+  {
+   "ad": "En az 5 farklı kamera açısı",
+   "gecti": true,
+   "deger": 8,
+   "zorunlu": true
+  },
+  {
+   "ad": "Art arda aynı kamera yok",
+   "gecti": true,
+   "deger": "",
+   "zorunlu": false
+  },
+  {
+   "ad": "Kanca ilk 3,5 sn içinde bitiyor",
+   "gecti": true,
+   "deger": "1.7 sn",
+   "zorunlu": true
+  },
+  {
+   "ad": "Mekan çeşitliliği (en az 2)",
+   "gecti": true,
+   "deger": "banyo, koridor, deneyevi, bahce, corbamutfak",
+   "zorunlu": false
+  },
+  {
+   "ad": "Konuşma hızı 1,7-3,8 kelime/sn",
+   "gecti": true,
+   "deger": "2.5",
+   "zorunlu": true
+  },
+  {
+   "ad": "Uzun replik yok",
+   "gecti": true,
+   "deger": 0,
+   "zorunlu": false
+  },
+  {
+   "ad": "Önceki videolara benzerlik < %35",
+   "gecti": true,
+   "deger": "%0 ",
+   "zorunlu": true
+  },
+  {
+   "ad": "Başlık 1-100 karakter",
+   "gecti": true,
+   "deger": 45,
+   "zorunlu": true
+  },
+  {
+   "ad": "Başlık <= 60 karakter",
+   "gecti": true,
+   "deger": 45,
+   "zorunlu": false
+  },
+  {
+   "ad": "Açıklama var, 5000 altı",
+   "gecti": true,
+   "deger": 1055,
+   "zorunlu": true
+  },
+  {
+   "ad": "Bilgi videosunda en az 2 kaynak",
+   "gecti": true,
+   "deger": 4,
+   "zorunlu": true
+  },
+  {
+   "ad": "Beyanlar dolu (çocuk, sentetik)",
+   "gecti": true,
+   "deger": "",
+   "zorunlu": true
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "baslik": "Kapıdan geçince neden unuturuz?",
+ "tur": "bilgi",
+ "format": "dikey",
+ "fps": 24,
+ "dil": "tr",
+ "muzik": "merak",
+ "muzik_tohum": 207,
+ "muzik_ses": 0.42,
+ "kapak": {
+  "yazi": "Buraya niye geldim?",
+  "an": 1.7
+ },
+ "karakterler": {
+  "derya": {
+   "kadin": true,
+   "ten": "#d9a07a",
+   "sac": "#8a3b1e",
+   "sac_stil": "kivircik",
+   "ust": "#3f8f5f",
+   "alt": "#c98f3a",
+   "kot": false,
+   "ayakkabi": "#f0e6d4",
+   "goz": "#4a7a4a",
+   "dudak": "#b5485a",
+   "boy": 0.96,
+   "tohum": 83,
+   "ses": 1,
+   "yuz": {
+    "cene": 0.2,
+    "burun": 0.6,
+    "yanak": 1.1,
+    "dudak": 1.0,
+    "kas": 0.4
+   }
+  },
+  "halil": {
+   "ten": "#cf9877",
+   "sac": "#dcd8d0",
+   "sac_stil": "dalgali",
+   "sakal": true,
+   "gozluk": "#7a3a22",
+   "ust": "#f0e2c0",
+   "ceket": "#8c3344",
+   "alt": "#4a4238",
+   "kot": false,
+   "ayakkabi": "#5a3a24",
+   "goz": "#4f6f86",
+   "boy": 0.98,
+   "tohum": 91,
+   "ses": 9,
+   "hiz": 1.06,
+   "yuz": {
+    "cene": 0.5,
+    "burun": 1.6,
+    "yanak": 0.9,
+    "dudak": 0.5,
+    "kas": 1.2,
+    "yasli": 1.0
+   }
+  }
+ },
+ "sahneler": [
+  {
+   "id": "s1",
+   "mekan": "banyo",
+   "zaman": "gunduz",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "derya",
+     "x": 0.35,
+     "z": -1.3,
+     "x2": -0.38,
+     "z2": 0,
+     "sure": 1.0,
+     "yon": 12,
+     "elde": "kepce"
+    },
+    {
+     "id": "halil",
+     "x": 0.5,
+     "yon": -24
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "derya",
+     "metin": "Dur... Ben buraya niye geldim?",
+     "duygu": "saskin",
+     "hareket": "getir",
+     "kamera": [
+      "genis",
+      "orta"
+     ],
+     "tepki": "merakli",
+     "bekle": 0.12
+    },
+    {
+     "kim": "halil",
+     "metin": "Banyoya kepçeyle mi geldin kızım?",
+     "duygu": "alayci",
+     "hareket": "isaret",
+     "kamera": "ikili",
+     "tepki": "saskin",
+     "hareketler": {
+      "derya": "getir"
+     }
+    },
+    {
+     "kim": "derya",
+     "metin": "Kepçe mi? Aa! Bu niye elimde?",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mekan": "koridor",
+   "zaman": "gunduz",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "halil",
+     "x": -0.42,
+     "yon": 18
+    },
+    {
+     "id": "derya",
+     "x": 0.42,
+     "yon": -20,
+     "elde": "kepce"
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "halil",
+     "metin": "Suç sende değil, kapıda!",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": "alcak",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "derya",
+     "metin": "Nasıl yani? Kapı hafızamı mı siliyor?",
+     "duygu": "merakli",
+     "hareket": "omuzsilk",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "halil",
+     "metin": "Silmiyor! Beynin yeni odada, yeni sayfa açıyor.",
+     "duygu": "mutlu",
+     "hareket": "anlat",
+     "kamera": [
+      "itme",
+      "ikili"
+     ],
+     "tepki": "merakli",
+     "nesne": "beyin",
+     "vurgu": "Yeni sayfa"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mekan": "deneyevi",
+   "zaman": "gunduz",
+   "ic": true,
+   "oyuncular": [
+    {
+     "id": "derya",
+     "x": -0.43,
+     "yon": 18,
+     "elde": "kepce"
+    },
+    {
+     "id": "halil",
+     "x": 0.43,
+     "yon": -18
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "halil",
+     "metin": "Denediler! İnsanlara, kutuda eşya taşıttılar.",
+     "duygu": "mutlu",
+     "hareket": "isaret",
+     "kamera": "genis",
+     "tepki": "merakli",
+     "vurgu": "2011 deneyi"
+    },
+    {
+     "kim": "halil",
+     "metin": "Kapıdan geçenler, daha çok unuttu!",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": [
+      "yorunge",
+      "orta"
+     ],
+     "tepki": "saskin"
+    },
+    {
+     "kim": "derya",
+     "metin": "Peki, geri dönünce hatırlamışlar mı?",
+     "duygu": "merakli",
+     "hareket": "dinle",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "halil",
+     "metin": "Hayır! Dönmek de işe yaramamış.",
+     "duygu": "alayci",
+     "hareket": "hayir",
+     "kamera": "ikili",
+     "tepki": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mekan": "bahce",
+   "zaman": "aksam",
+   "oyuncular": [
+    {
+     "id": "halil",
+     "x": -0.42,
+     "yon": 18
+    },
+    {
+     "id": "derya",
+     "x": 0.42,
+     "yon": -18,
+     "elde": "kepce"
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "halil",
+     "metin": "Ama yeni deneyde, yalnız kafası meşgulken unutmuşlar.",
+     "duygu": "merakli",
+     "hareket": "dusun",
+     "kamera": [
+      "orta",
+      "ikili"
+     ],
+     "tepki": "merakli",
+     "vurgu": "2021 deneyi"
+    },
+    {
+     "kim": "derya",
+     "metin": "Benim kafam hep meşgul! Telefon, mesaj, çorba...",
+     "duygu": "saskin",
+     "hareket": "anlat",
+     "kamera": "yakin",
+     "tepki": "alayci"
+    },
+    {
+     "kim": "halil",
+     "metin": "Çorba mı? Kızım, çorba taşıyor!",
+     "duygu": "korku",
+     "hareket": "sasir",
+     "kamera": "cokyakin",
+     "tepki": "korku",
+     "sars": true
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "mekan": "corbamutfak",
+   "zaman": "gunduz",
+   "ic": true,
+   "buhar": [
+    {
+     "x": 0.0,
+     "y": 1.2,
+     "z": -2.4,
+     "boy": 1.7
+    }
+   ],
+   "oyuncular": [
+    {
+     "id": "derya",
+     "x": -0.5,
+     "z": -0.9,
+     "x2": -0.32,
+     "z2": 0,
+     "sure": 1.1,
+     "yon": 10,
+     "elde": "kepce"
+    },
+    {
+     "id": "halil",
+     "x": 0.55,
+     "yon": -22
+    }
+   ],
+   "replikler": [
+    {
+     "kim": "derya",
+     "metin": "Geldim, geldim! Yetiştim!",
+     "duygu": "mutlu",
+     "hareket": "kos",
+     "kamera": "genis",
+     "tepki": "korku"
+    },
+    {
+     "kim": "halil",
+     "metin": "Eee, hadi! Ne bekliyorsun?",
+     "duygu": "kizgin",
+     "hareket": "isaret",
+     "kamera": "ikili",
+     "tepki": "saskin"
+    },
+    {
+     "kim": "derya",
+     "metin": "Dede... Ben buraya niye geldim?",
+     "duygu": "saskin",
+     "hareket": "getir",
+     "kamera": "orta",
+     "tepki": "saskin",
+     "bekle": 0.35
+    }
+   ]
+  }
+ ],
+ "efektler": [
+  {
+   "s": "s1",
+   "an": 0,
+   "ad": "gicirti",
+   "g": 0.8
+  },
+  {
+   "s": "s2",
+   "an": 0.02,
+   "ad": "gicirti",
+   "g": 0.5
+  },
+  {
+   "s": "s5",
+   "an": 0,
+   "ad": "tasma",
+   "g": 0.9
+  },
+  {
+   "s": "s5",
+   "an": 2.8,
+   "ad": "tasma",
+   "g": 0.6
+  }
+ ]
+}

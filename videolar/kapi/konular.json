@@ -1,0 +1,72 @@
+[
+ {
+  "konu": "Kapıdan geçince neden unuturuz?",
+  "puan": {
+   "merak": 9,
+   "paylasim": 9,
+   "duygu": 8,
+   "gorsellik": 8,
+   "ozgunluk": 7,
+   "kanit": 8,
+   "guvenlik": 10
+  },
+  "toplam": 84.0,
+  "elendi": null
+ },
+ {
+  "konu": "Vombatın küp şeklindeki dışkısı",
+  "puan": {
+   "merak": 9,
+   "paylasim": 8,
+   "duygu": 6,
+   "gorsellik": 6,
+   "ozgunluk": 6,
+   "kanit": 9,
+   "guvenlik": 9
+  },
+  "toplam": 75.0,
+  "elendi": null
+ },
+ {
+  "konu": "Kendi sesin kayıtta neden farklı?",
+  "puan": {
+   "merak": 8,
+   "paylasim": 7,
+   "duygu": 7,
+   "gorsellik": 6,
+   "ozgunluk": 4,
+   "kanit": 8,
+   "guvenlik": 10
+  },
+  "toplam": 69.4,
+  "elendi": null
+ },
+ {
+  "konu": "Ahtapotun neden üç kalbi var?",
+  "puan": {
+   "merak": 7,
+   "paylasim": 6,
+   "duygu": 5,
+   "gorsellik": 6,
+   "ozgunluk": 5,
+   "kanit": 8,
+   "guvenlik": 10
+  },
+  "toplam": 63.4,
+  "elendi": null
+ },
+ {
+  "konu": "Esnemek neden bulaşıcı?",
+  "puan": {
+   "merak": 7,
+   "paylasim": 7,
+   "duygu": 5,
+   "gorsellik": 6,
+   "ozgunluk": 4,
+   "kanit": 6,
+   "guvenlik": 9
+  },
+  "toplam": 61.6,
+  "elendi": null
+ }
+]

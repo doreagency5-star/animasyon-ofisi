@@ -11,3 +11,6 @@
 
 
 - 2027-01-01 uyumuyorum: yayınlanmadı; Metricool ücretsiz hesabın ayda 4 YouTube videosu sınırına takıldı. Video izlenme verisi yine yok; sonuç çıkarılamadı. Sıradaki deney: maraton, tarih türü, çelişkili ilk görüntü (arabadaki koşucu) ve enerjik müzik, 30,9 sn.
+
+
+- 2027-01-02 maraton: herkese açık yayınlandı, Metricool'da video bazında izlenme verisi yok (kanal abonesi 172); sonuç çıkarılamadı. Metricool ücretsiz hesabın ayda 4 YouTube videosu sınırı: ocakta maraton 1. videoydu. Sıradaki deney: kapi, bilgi türü, herkesin yaşadığı an, yanlış odada kepçe görüntüsüyle açılış ve aynı cümleyle döngülü final, 36,2 sn.

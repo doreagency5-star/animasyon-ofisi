@@ -1,0 +1,198 @@
+{
+ "gundem": [
+  {
+   "konu": "Hangi konu?",
+   "konusmalar": [
+    {
+     "ajan": "A017",
+     "tur": "oneri",
+     "soz": "Kapıdan geçince unutmak herkesin başına geliyor."
+    },
+    {
+     "ajan": "A014",
+     "tur": "oneri",
+     "soz": "Vombatın küp dışkısı daha şaşırtıcı."
+    },
+    {
+     "no": "i1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Kapı etkisini 2021'deki deneyler çoğunlukla bulamadı, kesin anlatamayız."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A031",
+     "tur": "cozum",
+     "soz": "Yeni deney de videoda anlatılacak; karşı bulgu hikayenin 'ama'sı olacak."
+    }
+   ],
+   "karar": "Kapı etkisi, karşı bulguyla birlikte."
+  },
+  {
+   "konu": "Açılış nasıl olsun?",
+   "konusmalar": [
+    {
+     "ajan": "A052",
+     "tur": "oneri",
+     "soz": "Kız odaya girip dursun."
+    },
+    {
+     "ajan": "A118",
+     "tur": "oneri",
+     "soz": "Banyoya elinde kepçeyle girsin."
+    },
+    {
+     "no": "i1",
+     "ajan": "A070",
+     "tur": "itiraz",
+     "soz": "Yalnız 'niye geldim' sıradan kalır."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A001",
+     "tur": "cozum",
+     "soz": "Kepçe ilk karede görünüyor; yanlış odada yanlış eşya gülümsetiyor."
+    }
+   ],
+   "karar": "Banyo ve kepçe."
+  },
+  {
+   "konu": "En riskli bilgi",
+   "konusmalar": [
+    {
+     "ajan": "A047",
+     "tur": "oneri",
+     "soz": "Kapı hafızayı siler diyelim."
+    },
+    {
+     "ajan": "A051",
+     "tur": "oneri",
+     "soz": "Beyin yeni sayfa açıyor diyelim."
+    },
+    {
+     "no": "i1",
+     "ajan": "A036",
+     "tur": "itiraz",
+     "soz": "Silmek yanlış; 2021'de etki dört deneyin yalnız birinde görüldü."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A051",
+     "tur": "cozum",
+     "soz": "Dede 'silmiyor' diye düzeltiyor, 'yalnız kafası meşgulken' cümlesi eklendi, ayrıntı açıklamada."
+    }
+   ],
+   "karar": "Başlıkta 'olabilir', videoda iki deney."
+  },
+  {
+   "konu": "Final",
+   "konusmalar": [
+    {
+     "ajan": "A056",
+     "tur": "oneri",
+     "soz": "Hafıza önerisiyle bitsin."
+    },
+    {
+     "ajan": "A069",
+     "tur": "oneri",
+     "soz": "Mutfağa koşup yine unutsun."
+    },
+    {
+     "no": "i1",
+     "ajan": "A006",
+     "tur": "itiraz",
+     "soz": "Öneri verirsek tavsiye videosuna döner, kaynaklar da bunu desteklemiyor."
+    },
+    {
+     "cevap": "i1",
+     "ajan": "A058",
+     "tur": "cozum",
+     "soz": "Çorba taşarken 'niye geldim' diyor; cümle videonun başına bağlanıyor."
+    }
+   ],
+   "karar": "Çorba ve sonsuz döngü."
+  }
+ ],
+ "oylar": {
+  "1": {
+   "oy": "kabul",
+   "neden": "Tek ana fikir var."
+  },
+  "2": {
+   "oy": "kabul",
+   "neden": "Zamana bağlı değil."
+  },
+  "3": {
+   "oy": "kabul",
+   "neden": "Sıra bilgi türünde."
+  },
+  "4": {
+   "oy": "kabul",
+   "neden": "Puanlamada birinci."
+  },
+  "5": {
+   "oy": "kabul",
+   "neden": "Karşı bulgu da anlatılıyor."
+  },
+  "6": {
+   "oy": "kabul",
+   "neden": "Replikler kısa."
+  },
+  "7": {
+   "oy": "kabul",
+   "neden": "Final başa bağlanıyor."
+  },
+  "8": {
+   "oy": "kabul",
+   "neden": "Kızıl kıvırcık saçlı torun ve gözlüklü dede yeni."
+  },
+  "9": {
+   "oy": "kabul",
+   "neden": "Beş yeni mekan."
+  },
+  "10": {
+   "oy": "kabul",
+   "neden": "Her oda ayrı renkte."
+  },
+  "11": {
+   "oy": "kabul",
+   "neden": "Açılar çeşitli."
+  },
+  "12": {
+   "oy": "kabul",
+   "neden": "Elde kepçe ve koşarak giriş yeni."
+  },
+  "13": {
+   "oy": "kabul",
+   "neden": "Ses ölçümü çizimden önce yapılacak."
+  },
+  "14": {
+   "oy": "kabul",
+   "neden": "Meraklı müzik konuya uygun."
+  },
+  "15": {
+   "oy": "kabul",
+   "neden": "Yazılar kısa."
+  },
+  "16": {
+   "oy": "kabul",
+   "neden": "Ölçüm çizimden sonra yapılacak."
+  },
+  "17": {
+   "oy": "kabul",
+   "neden": "Başlık 'olabilir' diyerek dürüst kalıyor."
+  },
+  "18": {
+   "oy": "kabul",
+   "neden": "Tıbbi tavsiye, marka ve gerçek kişi yok."
+  },
+  "19": {
+   "oy": "kabul",
+   "neden": "Boş yayın saati var."
+  },
+  "20": {
+   "oy": "kabul",
+   "neden": "Deney: herkesin yaşadığı an ve sonsuz döngü."
+  }
+ }
+}
